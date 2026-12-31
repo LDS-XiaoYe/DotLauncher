@@ -1,0 +1,8 @@
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="pin_direct" android:enabled="true"
+        android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/pin_action">
+        <intent android:action="android.intent.action.VIEW"
+            android:targetPackage="dev.dotshortcut.launch"
+            android:targetClass="dev.dotshortcut.launch.PinActivity"/>
+    </shortcut>
+</shortcuts>
